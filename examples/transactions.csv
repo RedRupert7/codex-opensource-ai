@@ -1,0 +1,10 @@
+tx_id,customer_id,timestamp,direction,amount,counterparty
+T1,C001,2026-01-05T09:00:00,in,9500,Sample Sender A
+T2,C001,2026-01-06T10:00:00,in,9200,Sample Sender B
+T3,C001,2026-01-07T08:00:00,in,9800,Sample Sender C
+T4,C002,2026-01-10T12:00:00,in,5000,Sample Sender D
+T5,C002,2026-01-10T15:00:00,out,4900,Sample Payee X
+T6,C003,2026-01-11T09:00:00,out,200,Sample Payee X
+T7,C004,2026-01-12T09:00:00,out,300,Sample Payee X
+T8,C005,2025-08-01T09:00:00,in,100,Sample Sender E
+T9,C005,2026-01-15T09:00:00,in,12000,Sample Sender F
