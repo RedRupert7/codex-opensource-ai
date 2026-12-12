@@ -60,7 +60,7 @@ def load_csv(path):
 
 
 def _burst(txs, window, count):
-    """Return the first group of $COUNT or more inside the window."""
+    """Return the first group of `count` or more inside `window`."""
     start = 0
     for end, tx in enumerate(txs):
         while tx.timestamp - txs[start].timestamp > window:
